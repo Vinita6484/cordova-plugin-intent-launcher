@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin id="cordova-plugin-intent-launcher" version="1.0.0" xmlns="http://apache.org/cordova/ns/plugins/1.0">
+  <name>Intent Launcher</name>
+  <description>Launch Android intents from Cordova</description>
+  <license>MIT</license>
+  <keywords>cordova,intent,android,launcher</keywords>
+  <platform name="android">
+    <source-file src="src/android/IntentLauncher.java" target-dir="src/com/vinita/intentlauncher" />
+    <js-module src="www/intentLauncher.js" name="intentLauncher">
+      <clobbers target="window.intentLauncher" />
+    </js-module>
+  </platform>
+</plugin>
